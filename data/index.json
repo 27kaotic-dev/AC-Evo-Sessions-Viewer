@@ -1,7 +1,7 @@
 {
  "format": 1,
  "app": "ACEVO Results Viewer",
- "updated": "2026-11-30T09:35:23",
+ "updated": "2026-11-30T12:03:22",
  "sessions": [
   {
    "id": "0e6f487092f1",
@@ -3060,6 +3060,20 @@
    "drivers": 1,
    "laps": 11,
    "fp": "3cc3a7466e08",
+   "cloud": true
+  },
+  {
+   "id": "bbd1ef65dbbb",
+   "file": "sessions/bbd1ef65dbbb.json",
+   "track": "Nurburgring",
+   "layout": "Sprint",
+   "date": "2026-12-01",
+   "time": "01:03:20",
+   "type": "Practice",
+   "weather": "",
+   "drivers": 3,
+   "laps": 33,
+   "fp": "c1e5f3b6f9a6",
    "cloud": true
   }
  ],
