@@ -1,7 +1,7 @@
 {
  "format": 1,
  "app": "ACEVO Results Viewer",
- "updated": "2026-12-02T09:07:51",
+ "updated": "2026-12-02T09:16:16",
  "sessions": [
   {
    "id": "0e6f487092f1",
@@ -3186,6 +3186,20 @@
    "drivers": 11,
    "laps": 126,
    "fp": "e972d4dcb628",
+   "cloud": true
+  },
+  {
+   "id": "ce1454cd2e4d",
+   "file": "sessions/ce1454cd2e4d.json",
+   "track": "Nurburgring",
+   "layout": "Sprint",
+   "date": "2026-12-02",
+   "time": "22:16:14",
+   "type": "Qualify",
+   "weather": "",
+   "drivers": 9,
+   "laps": 19,
+   "fp": "5019f6966242",
    "cloud": true
   }
  ],
