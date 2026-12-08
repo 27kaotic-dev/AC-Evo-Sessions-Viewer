@@ -1,7 +1,7 @@
 {
  "format": 1,
  "app": "ACEVO Results Viewer",
- "updated": "2026-12-06T09:44:59",
+ "updated": "2026-12-08T08:07:48",
  "sessions": [
   {
    "id": "0e6f487092f1",
@@ -3382,6 +3382,20 @@
    "drivers": 4,
    "laps": 8,
    "fp": "ba2e9c69ca8c",
+   "cloud": true
+  },
+  {
+   "id": "53845e1d516a",
+   "file": "sessions/53845e1d516a.json",
+   "track": "Circuit Of The Americas",
+   "layout": "National",
+   "date": "2026-12-08",
+   "time": "21:07:46",
+   "type": "Practice",
+   "weather": "",
+   "drivers": 1,
+   "laps": 2,
+   "fp": "31e80afe2c05",
    "cloud": true
   }
  ],
