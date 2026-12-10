@@ -1,7 +1,7 @@
 {
  "format": 1,
  "app": "ACEVO Results Viewer",
- "updated": "2026-12-10T08:12:52",
+ "updated": "2026-12-10T08:44:56",
  "sessions": [
   {
    "id": "0e6f487092f1",
@@ -3424,6 +3424,20 @@
    "drivers": 8,
    "laps": 14,
    "fp": "b4cd90b023f0",
+   "cloud": true
+  },
+  {
+   "id": "3656a89d264c",
+   "file": "sessions/3656a89d264c.json",
+   "track": "Circuit Of The Americas",
+   "layout": "National",
+   "date": "2026-12-10",
+   "time": "21:44:54",
+   "type": "Race",
+   "weather": "",
+   "drivers": 10,
+   "laps": 146,
+   "fp": "7640af71408d",
    "cloud": true
   }
  ],
