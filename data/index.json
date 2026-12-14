@@ -1,7 +1,7 @@
 {
  "format": 1,
  "app": "ACEVO Results Viewer",
- "updated": "2026-12-14T01:07:26",
+ "updated": "2026-12-14T01:42:26",
  "sessions": [
   {
    "id": "0e6f487092f1",
@@ -3690,6 +3690,20 @@
    "drivers": 6,
    "laps": 7,
    "fp": "e548a533c3fd",
+   "cloud": true
+  },
+  {
+   "id": "2276eb3dade0",
+   "file": "sessions/2276eb3dade0.json",
+   "track": "Mount Panorama",
+   "layout": "GP",
+   "date": "2026-12-14",
+   "time": "14:42:24",
+   "type": "Race",
+   "weather": "",
+   "drivers": 10,
+   "laps": 50,
+   "fp": "8b380d5ce72c",
    "cloud": true
   }
  ],
