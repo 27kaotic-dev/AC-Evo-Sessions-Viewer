@@ -1,7 +1,7 @@
 {
  "format": 1,
  "app": "ACEVO Results Viewer",
- "updated": "2026-12-16T10:19:05",
+ "updated": "2026-12-16T11:56:56",
  "sessions": [
   {
    "id": "0e6f487092f1",
@@ -3816,6 +3816,20 @@
    "drivers": 4,
    "laps": 45,
    "fp": "1e19f9eb0911",
+   "cloud": true
+  },
+  {
+   "id": "e597329426f5",
+   "file": "sessions/e597329426f5.json",
+   "track": "Mount Panorama",
+   "layout": "GP",
+   "date": "2026-12-17",
+   "time": "00:56:54",
+   "type": "Practice",
+   "weather": "",
+   "drivers": 1,
+   "laps": 1,
+   "fp": "32102566bbfc",
    "cloud": true
   }
  ],
