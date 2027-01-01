@@ -1,7 +1,7 @@
 {
  "format": 1,
  "app": "ACEVO Results Viewer",
- "updated": "2027-01-01T09:24:55",
+ "updated": "2027-01-01T09:32:07",
  "sessions": [
   {
    "id": "0e6f487092f1",
@@ -3998,6 +3998,20 @@
    "drivers": 5,
    "laps": 69,
    "fp": "9cc15e08484b",
+   "cloud": true
+  },
+  {
+   "id": "dbd6d73ddb4b",
+   "file": "sessions/dbd6d73ddb4b.json",
+   "track": "Monza",
+   "layout": "GP",
+   "date": "2027-01-01",
+   "time": "22:32:06",
+   "type": "Qualify",
+   "weather": "",
+   "drivers": 5,
+   "laps": 8,
+   "fp": "544e4230c762",
    "cloud": true
   }
  ],
