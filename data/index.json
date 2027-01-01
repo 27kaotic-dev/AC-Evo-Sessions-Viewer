@@ -1,7 +1,7 @@
 {
  "format": 1,
  "app": "ACEVO Results Viewer",
- "updated": "2026-12-17T09:36:14",
+ "updated": "2027-01-01T03:53:23",
  "sessions": [
   {
    "id": "0e6f487092f1",
@@ -3928,6 +3928,20 @@
    "drivers": 12,
    "laps": 122,
    "fp": "1152e04de1c7",
+   "cloud": true
+  },
+  {
+   "id": "7c8e5900ed57",
+   "file": "sessions/7c8e5900ed57.json",
+   "track": "Watkins Glen International",
+   "layout": "Short Inner Loop",
+   "date": "2027-01-01",
+   "time": "16:53:22",
+   "type": "Practice",
+   "weather": "",
+   "drivers": 1,
+   "laps": 2,
+   "fp": "7e1caea27aee",
    "cloud": true
   }
  ],
